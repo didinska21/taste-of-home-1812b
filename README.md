@@ -14,3 +14,18 @@ its humour, and how specific and doable the trick is.
 three spoken beats — the dish as it lands on the table, the trick,
 and the family verdict — checks it against the 1–200 character
 gate, and writes it as UTF-8 to `/output/entry.txt`.
+
+## Why this line
+
+The dish carries the sensory load up front — a miso-honey lacquer,
+the sizzle, edges charred like candy — so it reads mouth-watering
+before the trick even arrives. The trick itself is one concrete,
+doable move (broil only the last two minutes), and the humour
+grows out of the cooking: the cook claims the black bits were
+intentional, and the table proves it by fighting over them.
+
+## Run it
+
+```sh
+python3 -P -s main.py   # writes /output/entry.txt (184 characters)
+```
